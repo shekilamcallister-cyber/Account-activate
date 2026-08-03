@@ -1,2 +1,3 @@
-# Account-activate
-Allow account to be open and running able to withdraw acquired funds 
+git config--- global user. shekila mcalister 
+git config--- global user. shekilaboss@gmail.com 
+
